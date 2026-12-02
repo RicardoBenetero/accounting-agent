@@ -8,7 +8,11 @@ version = "0.1.0"
 description = "Projeto de estudos do curso de agentes de inteligência artificial"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "langchain-groq",
+    "langchain-core",
+    "python-dotenv",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
